@@ -1,0 +1,9 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+body{background:#548687;text-align:center;}
+h1{margin:20px;color:#fff;}
+.container{display:flex;justify-content:center;align-items:center;height:70vh;}
+.game{width:60vmin;height:60vmin;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+.box{border:none;border-radius:10px;font-size:8vmin;background:#fff;color:#b0413e;cursor:pointer;}
+.buttons{margin:20px;}
+button{padding:12px 24px;margin:8px;border:none;border-radius:8px;background:#000;color:#fff;cursor:pointer;}
+#msg{color:#fff;font-size:24px;font-weight:bold;margin:20px;}
